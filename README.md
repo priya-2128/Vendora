@@ -47,7 +47,3 @@ Vendora/
 └── README.md
  Installation
 
-bash
-git clone https://github.com/your-username/vendora.git
-cd vendora
-pip install -r requirements.txt
